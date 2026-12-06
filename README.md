@@ -9,7 +9,7 @@ java.util.HashMap.
 | Nama | NIM |
 |------|-----|
 | (Fredy Yusuf Habibi S) | (202510370110279) |
-| (Toyfatul Najiyah) | (202510370110292) |
+| (Thoyfatul Najiyah) | (202510370110292) |
 
 ## Kemampuan Program
 - **Cari arti lewat GUI:** isi kolom Kata, lalu tekan tombol Terjemahkan,

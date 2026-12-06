@@ -24,11 +24,11 @@ java.util.HashMap.
 
 Saat kata berhasil ditemukan:
 
-![Kata ditemukan](katadi temukan.png)
+![Kata ditemukan](kata_ditemukan.png)
 
 Saat kata tidak ada di kamus:
 
-![Kata tidak ada](katatidakditemukan.png)
+![Kata tidak ada](kata_tidak_di_temukan.png)
 
 ## Menjalankan Program
 Buka proyek dengan IntelliJ IDEA, lalu jalankan file KamusMini.java.
